@@ -1,0 +1,8 @@
+.env
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+# Ignore local database files if they ever end up in this folder
+*.db

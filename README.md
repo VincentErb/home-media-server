@@ -1,0 +1,1 @@
+This repo contains automation and configuration for the services deployed on my home server.
